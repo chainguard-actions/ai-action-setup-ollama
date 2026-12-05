@@ -1,6 +1,16 @@
 {
   "owner": "ai-action",
   "repo": "setup-ollama",
-  "version": "",
-  "url": "https://github.com/ai-action/setup-ollama"
+  "version": "v2.1.23",
+  "commit_sha": "4f3986b19ea4d7d986f3d7b16b92a4b9e8fe32ea",
+  "url": "https://github.com/ai-action/setup-ollama",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/ai-action/setup-ollama/v2.1.23/sha256-0be88ef63505c6de43f74c331cb837abff95099a7717cfd35e7cd7436ce51d81.tar.gz",
+    "sha256": "0be88ef63505c6de43f74c331cb837abff95099a7717cfd35e7cd7436ce51d81",
+    "size_bytes": 164809
+  }
 }
