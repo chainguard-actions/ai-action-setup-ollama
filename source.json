@@ -2,7 +2,7 @@
   "owner": "ai-action",
   "repo": "setup-ollama",
   "version": "v2",
-  "commit_sha": "c33cb8ded7fc1da1634446f49783b35f59364e93",
+  "commit_sha": "4f3986b19ea4d7d986f3d7b16b92a4b9e8fe32ea",
   "url": "https://github.com/ai-action/setup-ollama",
   "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
